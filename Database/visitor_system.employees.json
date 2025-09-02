@@ -1,0 +1,102 @@
+[{
+  "_id": {
+    "$oid": "68b144ad5a9a1c30512d99bf"
+  },
+  "name": "John Doe",
+  "email": "john@example.com",
+  "phone": "9876543210",
+  "department": "IT",
+  "designation": "Manager",
+  "createdAt": {
+    "$date": "2025-08-29T06:11:57.444Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T06:11:57.444Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b144e15a9a1c30512d99c1"
+  },
+  "name": "kishor patil",
+  "email": "k@example.com",
+  "phone": "9876550210",
+  "department": "IT",
+  "designation": "Manager",
+  "createdAt": {
+    "$date": "2025-08-29T06:12:49.833Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T06:12:49.833Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "name": "priti more",
+  "email": "p@example.com",
+  "phone": "9876550210",
+  "department": "IT",
+  "designation": "Manager",
+  "createdAt": {
+    "$date": "2025-08-29T06:13:08.546Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T06:13:08.546Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b145055a9a1c30512d99c5"
+  },
+  "name": "sayali patil",
+  "email": "sp@example.com",
+  "phone": "9876550210",
+  "department": "IT",
+  "designation": "Manager",
+  "createdAt": {
+    "$date": "2025-08-29T06:13:25.651Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T06:13:25.651Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1ad706aff0f00d9dc9afc"
+  },
+  "name": "Rohit Singh",
+  "email": "rohit.singh@company.com",
+  "phone": "9876543210",
+  "department": "IT",
+  "designation": "Software Engineer",
+  "createdAt": {
+    "$date": "2025-08-29T13:38:56.153Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:38:56.153Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1ad7b6aff0f00d9dc9afe"
+  },
+  "name": "Priya Mehta",
+  "email": "priya.mehta@company.com",
+  "phone": "9876501234",
+  "department": "Human Resources",
+  "designation": "HR Manager",
+  "createdAt": {
+    "$date": "2025-08-29T13:39:07.592Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:39:07.592Z"
+  },
+  "__v": 0
+}]

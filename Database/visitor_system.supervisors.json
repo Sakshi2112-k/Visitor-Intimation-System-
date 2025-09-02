@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "689c63b4719bd42ed3d5e890"
+  },
+  "name": "Sakshi",
+  "email": "sakshikudale021@gmail.comm",
+  "password": "$2b$10$4I6jCkecxUtWKgKXvB6HCuH5NlOZaLevze1aA4mCcdH/5aaxy12Di",
+  "department": "supervisor",
+  "__v": 0
+}]

@@ -1,0 +1,296 @@
+[{
+  "_id": {
+    "$oid": "68b06702e7007e8525ceb0e0"
+  },
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "9876543210",
+  "purpose": "Meeting with HR",
+  "employeeId": {
+    "$oid": "64f2c9f8b43d7a21a8c9d123"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-28T14:26:10.682Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b067a61e5acbc1f0e24c25"
+  },
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "9876543210",
+  "purpose": "Meeting with HR",
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-28T14:28:54.513Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b06815e5fe0c1085bac3ad"
+  },
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "phone": "9876543210",
+  "purpose": "Meeting with HR",
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-28T14:30:45.049Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b07d066628a7488b30f3cd"
+  },
+  "name": "sakshi patil",
+  "email": "sak@example.com",
+  "phone": "9876543219",
+  "purpose": "Interview",
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-28T16:00:06.516Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b147365a9a1c30512d99e8"
+  },
+  "name": "Alice Smith",
+  "email": "alice.smith@example.com",
+  "phone": "9876501234",
+  "purpose": "Meeting",
+  "employeeId": {
+    "$oid": "68b145055a9a1c30512d99c5"
+  },
+  "status": "Pending",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-29T06:22:46.426Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T06:22:46.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1543637738533359ca21b"
+  },
+  "name": "anisha patil",
+  "email": "ap@example.com",
+  "phone": "9876543219",
+  "purpose": "Interview",
+  "status": "Pending",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-29T07:18:14.757Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T07:18:14.757Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b154f737738533359ca229"
+  },
+  "name": "anisha patil",
+  "email": "ap@example.com",
+  "phone": "9876501234",
+  "purpose": "Project Discussion",
+  "employeeId": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "status": "Pending",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-29T07:21:27.750Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T07:21:27.750Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b1550937738533359ca22b"
+  },
+  "name": "anisha patil",
+  "email": "ap@example.com",
+  "phone": "9876501234",
+  "purpose": "Project Discussion",
+  "employeeId": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "status": "Pending",
+  "remarks": "",
+  "gatePassIssued": false,
+  "createdAt": {
+    "$date": "2025-08-29T07:21:45.444Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T07:21:45.444Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b158ff54b319f41c441c17"
+  },
+  "name": "John Doe",
+  "purpose": "Project Discussion",
+  "employeeId": {
+    "$oid": "68b144e15a9a1c30512d99c1"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T07:38:39.285Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T07:41:05.444Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T07:41:05.437Z"
+  },
+  "gatePassId": "GP-1756453265432"
+},
+{
+  "_id": {
+    "$oid": "68b1a7796aff0f00d9dc9ac5"
+  },
+  "name": "priti patel",
+  "purpose": "Meeting",
+  "employeeId": {
+    "$oid": "68b145055a9a1c30512d99c5"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:13:29.738Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:55:43.140Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T13:55:43.140Z"
+  },
+  "gatePassId": "GP-1756475743140"
+},
+{
+  "_id": {
+    "$oid": "68b1a7d76aff0f00d9dc9acc"
+  },
+  "name": "Anisha patel",
+  "purpose": "Meeting",
+  "employeeId": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:15:03.380Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:52:33.283Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T13:52:33.282Z"
+  },
+  "gatePassId": "GP-1756475553282"
+},
+{
+  "_id": {
+    "$oid": "68b1adb96aff0f00d9dc9b01"
+  },
+  "name": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "employeeId": {
+    "$oid": "68b1ad7b6aff0f00d9dc9afe"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:40:09.363Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:46:05.472Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T13:46:05.470Z"
+  },
+  "gatePassId": "GP-1756475165469"
+},
+{
+  "_id": {
+    "$oid": "68b1aed76aff0f00d9dc9b10"
+  },
+  "name": "pragati patel",
+  "purpose": "Meeting",
+  "employeeId": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:44:55.866Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T14:01:08.953Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T14:01:08.952Z"
+  },
+  "gatePassId": "GP-1756476068951"
+},
+{
+  "_id": {
+    "$oid": "68b1aef86aff0f00d9dc9b13"
+  },
+  "name": "Siya More",
+  "purpose": "Meeting",
+  "employeeId": {
+    "$oid": "68b144f45a9a1c30512d99c3"
+  },
+  "status": "Issued",
+  "remarks": "",
+  "gatePassIssued": true,
+  "createdAt": {
+    "$date": "2025-08-29T13:45:28.124Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-29T13:50:41.136Z"
+  },
+  "__v": 0,
+  "gatePassGeneratedAt": {
+    "$date": "2025-08-29T13:50:41.135Z"
+  },
+  "gatePassId": "GP-1756475441134"
+}]

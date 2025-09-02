@@ -1,0 +1,302 @@
+[{
+  "_id": {
+    "$oid": "689d98a19e5771d63dda99e6"
+  },
+  "visitorName": "John Smith",
+  "purpose": "Meeting with HR",
+  "datetime": "2025-08-14 10:30 AM",
+  "employeeName": "Alice Johnson",
+  "generatedAt": {
+    "$date": "2025-08-14T08:04:49.572Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689d98a99e5771d63dda99e8"
+  },
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "generatedAt": {
+    "$date": "2025-08-14T08:04:57.170Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689d9a196d9e0c8f989ff65d"
+  },
+  "visitorName": "John Smith",
+  "purpose": "Meeting with HR",
+  "datetime": "2025-08-14 10:30 AM",
+  "employeeName": "Alice Johnson",
+  "status": "Issued",
+  "generatedAt": {
+    "$date": "2025-08-14T08:11:05.280Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689d9c4b6d9e0c8f989ff65f"
+  },
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "generatedAt": {
+    "$date": "2025-08-14T08:20:27.921Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689d9c656d9e0c8f989ff661"
+  },
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "generatedAt": {
+    "$date": "2025-08-14T08:20:53.545Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da200bb9efec9a2e7c425"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:44:49.108Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:44:49.108Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da250bb9efec9a2e7c427"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:46:08.304Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:46:08.304Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da254bb9efec9a2e7c429"
+  },
+  "visitorId": "2",
+  "visitorName": "Neha Desai",
+  "purpose": "Technical Interview",
+  "datetime": "2025-08-05 1:00 PM",
+  "employeeName": "Priya Mehta",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:46:12.400Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:46:12.400Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da334bb9efec9a2e7c42b"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:49:56.725Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:49:56.725Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da362bb9efec9a2e7c42d"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:50:42.271Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:50:42.271Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da369bb9efec9a2e7c42f"
+  },
+  "visitorId": "2",
+  "visitorName": "Neha Desai",
+  "purpose": "Technical Interview",
+  "datetime": "2025-08-05 1:00 PM",
+  "employeeName": "Priya Mehta",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:50:49.808Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:50:49.808Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da36ebb9efec9a2e7c431"
+  },
+  "visitorId": "3",
+  "visitorName": "Amita Shah",
+  "purpose": "Project ",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:50:54.426Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:50:54.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689da387bb9efec9a2e7c433"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T08:51:19.881Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T08:51:19.881Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689db4fcc3efebf1c9c61f99"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T10:05:48.105Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T10:05:48.105Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689db6f26ab43c4ec7109a4b"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-14T10:14:10.906Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-14T10:14:10.906Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a6cbdad39fd89d77bf6334"
+  },
+  "visitorId": "2",
+  "visitorName": "Neha Desai",
+  "purpose": "Technical Interview",
+  "datetime": "2025-08-05 1:00 PM",
+  "employeeName": "Priya Mehta",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-21T07:33:46.143Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T07:33:46.143Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68a6cbf4d39fd89d77bf6336"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-21T07:34:12.356Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-21T07:34:12.356Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b05b0caa3eb41a125b6e84"
+  },
+  "visitorId": "1",
+  "visitorName": "Amit Sharma",
+  "purpose": "Project Discussion",
+  "datetime": "2025-08-05 11:30 AM",
+  "employeeName": "Rohit Singh",
+  "status": "Issued",
+  "createdAt": {
+    "$date": "2025-08-28T13:35:08.536Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-28T13:35:08.536Z"
+  },
+  "__v": 0
+}]
